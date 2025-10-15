@@ -1,0 +1,1130 @@
+/* ============================================================ */
+/* FUENTES Y RESET GLOBAL */
+/* ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  background: #f5f5f5;
+  overflow-x: hidden;
+  color: #003366;
+}
+
+/* ============================================================ */
+/* ESTRUCTURA PRINCIPAL */
+/* ============================================================ */
+.presentation {
+  width: 100vw;
+  height: 100vh;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+.slide {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  scroll-snap-align: start;
+  position: relative;
+  text-align: center;
+}
+
+.slide-number {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  font-size: 14px;
+  color: #003366;
+  opacity: 0.6;
+  font-weight: 600;
+}
+
+/* ============================================================ */
+/* SLIDE 1 - PORTADA */
+/* ============================================================ */
+.slide-1 {
+  background: linear-gradient(135deg, #003366 0%, #004d99 100%);
+  color: white;
+}
+
+.header-logos {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.logo-box {
+  background: none;
+  box-shadow: none;
+  padding: 0;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90px;
+}
+
+.logo-box img {
+  height: 90px;
+  width: auto;
+  object-fit: contain;
+  object-position: center;
+}
+
+.slide-1 h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 64px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.slide-1 .subtitle {
+  font-size: 24px;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.slide-1 .highlight {
+  color: #00BFFF;
+  font-weight: 700;
+}
+
+.logo-mef {
+  font-size: 18px;
+  margin-top: 60px;
+  padding: 15px 30px;
+  border: 2px solid #00BFFF;
+  border-radius: 8px;
+}
+
+/* ============================================================ */
+/* SLIDES GENERALES */
+/* ============================================================ */
+.slide-light { background: #ffffff; }
+.slide-alt { background: #f5f5f5; }
+
+h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+  color: #003366;
+  text-transform: uppercase;
+  margin-bottom: 40px;
+}
+
+h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.content-box {
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* ============================================================ */
+/* TARJETAS ESTADÍSTICAS */
+/* ============================================================ */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 51, 102, 0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 10px 35px rgba(0, 191, 255, 0.25);
+}
+
+.stat-number {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 64px;
+  font-weight: 800;
+  color: #00BFFF;
+  margin-bottom: 10px;
+  animation: pulse 2s infinite;
+}
+
+.stat-label {
+  font-size: 18px;
+  color: #003366;
+  font-weight: 600;
+}
+
+/* ============================================================ */
+/* ¿QUÉ SON DATOS ABIERTOS? */
+/* ============================================================ */
+
+.definition-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+  }
+  
+  .definition-card {
+    background: #ffffff;
+    padding: 40px 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 51, 102, 0.08);
+    border-top: 5px solid #00BFFF;
+    transition: all 0.3s ease;
+  }
+  
+  .definition-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 191, 255, 0.2);
+  }
+  
+  .definition-icon {
+    font-size: 70px;
+    margin-bottom: 15px;
+  }
+  
+  .definition-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 22px;
+    color: #00BFFF;
+    font-weight: 800;
+    margin-bottom: 8px;
+  }
+  
+  .definition-text {
+    font-size: 17px;
+    color: #555;
+  }
+  
+  /* ============================================================ */
+  /* BLOQUE GOBIERNO ABIERTO */
+  /* ============================================================ */
+  
+  .gobierno-abierto {
+    background: linear-gradient(135deg, #003366 0%, #004d99 100%);
+    color: white;
+    padding: 45px 60px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 51, 102, 0.3);
+    margin-top: 50px;
+  }
+  
+  .gobierno-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .gobierno-icon .icon-emoji {
+    width: 120px;
+    height: 120px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 4px solid #00BFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    flex-shrink: 0;
+  }
+  
+  .gobierno-title {
+    color: #00BFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+  
+  .gobierno-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    gap: 20px 40px;
+  }
+  
+  .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .feature-check {
+    width: 35px;
+    height: 35px;
+    background: #00BFFF;
+    color: #003366;
+    font-weight: bold;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .feature-item span {
+    font-size: 18px;
+    font-weight: 600;
+  }
+  
+  /* ============================================================ */
+  /* RESPONSIVE */
+  /* ============================================================ */
+  @media (max-width: 768px) {
+    .definition-grid {
+      grid-template-columns: 1fr;
+    }n 
+  
+    .gobierno-content {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .gobierno-features {
+      grid-template-columns: 1fr;
+    }
+  
+    .gobierno-icon .icon-emoji {
+      margin-bottom: 20px;
+    }
+  }
+  
+
+/* ============================================================ */
+/* DATOS VS INFORMACIÓN */
+/* ============================================================ */
+.data-info-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.data-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 40px 35px;
+  box-shadow: 0 10px 25px rgba(0, 51, 102, 0.1);
+  border-top: 5px solid #00BFFF;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.data-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 191, 255, 0.2);
+}
+
+.data-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: rgba(0, 191, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 52px;
+  color: #00BFFF;
+  border: 4px solid #00BFFF;
+}
+
+.info-icon {
+  background: rgba(0, 51, 102, 0.08);
+  color: #003366;
+  border-color: #003366;
+}
+
+.data-card h3 {
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.data-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.data-card ul li {
+  margin-bottom: 12px;
+  color: #555;
+  font-size: 17px;
+  line-height: 1.5;
+  position: relative;
+  padding-left: 20px;
+}
+
+.data-card ul li::before {
+  content: '•';
+  color: #00BFFF;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.example-box {
+  margin-top: 25px;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.example-datos {
+  background: rgba(0, 191, 255, 0.1);
+  border-left: 4px solid #00BFFF;
+}
+
+.example-info {
+  background: rgba(0, 51, 102, 0.08);
+  border-left: 4px solid #003366;
+}
+
+/* Línea de transformación */
+.data-transform {
+  background: linear-gradient(90deg, #00BFFF 0%, #003366 100%);
+  color: white;
+  padding: 25px 40px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  font-size: 22px;
+  font-weight: 600;
+  box-shadow: 0 6px 25px rgba(0, 51, 102, 0.25);
+}
+
+.data-transform .transform-text {
+  font-weight: 800;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.data-transform .transform-sub {
+  font-weight: 400;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.data-transform .arrow {
+  font-size: 36px;
+}
+
+/* ============================================================ */
+/* CATEGORÍAS ESTRATÉGICAS (HORIZONTAL) */
+/* ============================================================ */
+.category-list {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 50px;
+}
+
+.category-item {
+  flex: 1 1 250px;
+  max-width: 280px;
+  background: white;
+  color: #003366;
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(0, 51, 102, 0.1);
+  border-top: 5px solid #00BFFF;
+  transition: all 0.3s ease;
+}
+
+.category-item:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 10px 30px rgba(0, 191, 255, 0.25);
+}
+
+.category-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+  color: #00BFFF;
+}
+
+/* ============================================================ */
+/* NAVEGACIÓN LATERAL */
+/* ============================================================ */
+.navigation {
+  position: fixed;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nav-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #003366;
+  opacity: 0.3;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-dot:hover,
+.nav-dot.active {
+  opacity: 1;
+  background: #00BFFF;
+  transform: scale(1.3);
+}
+
+/* ============================================================ */
+/* ANIMACIONES */
+/* ============================================================ */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.animate-fadeInUp,
+.animate-fadeInLeft,
+.animate-fadeInRight,
+.animate-fadeInScale {
+  opacity: 0;
+  animation-fill-mode: forwards;
+}
+
+.animate-fadeInUp { animation: fadeInUp 0.8s ease-out; }
+.animate-fadeInLeft { animation: fadeInUp 0.8s ease-out; }
+.animate-fadeInRight { animation: fadeInUp 0.8s ease-out; }
+.animate-fadeInScale { animation: fadeInUp 0.8s ease-out; }
+
+/* Delays */
+.delay-200 { animation-delay: 0.2s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-600 { animation-delay: 0.6s; }
+.delay-800 { animation-delay: 0.8s; }
+.delay-1000 { animation-delay: 1s; }
+
+/* ============================================================ */
+/* RESPONSIVE */
+/* ============================================================ */
+@media (max-width: 768px) {
+  .slide { padding: 40px 20px; }
+
+  .header-logos {
+    flex-direction: column;
+    top: 15px;
+    left: 15px;
+    gap: 10px;
+  }
+
+  .logo-box img { height: 60px; }
+
+  .slide-1 h1 { font-size: 36px; }
+  h2 { font-size: 32px; }
+
+  .definition-grid,
+  .feature-grid,
+  .impact-list,
+  .category-list,
+  .data-info-container {
+    grid-template-columns: 1fr;
+  }
+
+  .data-transform {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .gobierno-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .cta-box { padding: 40px 20px; }
+}
+/* ============================================================ */
+/* CTA BOX - PORTALES DEL MEF */
+/* ============================================================ */
+
+.cta-box {
+    background: linear-gradient(135deg, #003366 0%, #003366);
+    color: white;
+    padding: 60px;
+    border-radius: 25px;
+    text-align: center;
+    margin-top: 50px;
+    box-shadow: 0 12px 40px rgba(0, 191, 255, 0.3);
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    transition: all 0.3s ease;
+  }
+  
+  .cta-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 50px rgba(0, 191, 255, 0.4);
+  }
+  
+  .cta-box h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 15px;
+  }
+  
+  .cta-box p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    opacity: 0.95;
+    font-weight: 400;
+  }
+  
+  .cta-url {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    background: #ffffff;
+    color: #003366;
+    padding: 18px 40px;
+    border-radius: 12px;
+    display: inline-block;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  }
+  
+  .cta-url:hover {
+    transform: translateY(-3px);
+    background: #f5f5f5;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* ============================================================ */
+  /* RESPONSIVE */
+  /* ============================================================ */
+  @media (max-width: 768px) {
+    .cta-box {
+      padding: 40px 25px;
+    }
+  
+    .cta-box h3 {
+      font-size: 26px;
+    }
+  
+    .cta-box p {
+      font-size: 18px;
+    }
+  
+    .cta-url {
+      font-size: 18px;
+      padding: 15px 25px;
+    }
+  }
+
+  /* ============================================================ */
+/* SLIDE: TRES FORMAS DE INTERACTUAR */
+/* ============================================================ */
+
+/* Diagrama de flujo horizontal */
+.flow-diagram {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+  }
+  
+  .flow-item {
+    text-align: center;
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .flow-icon {
+    width: 120px;
+    height: 120px;
+    background: #003366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 58px;
+    color: white;
+    margin: 0 auto 20px;
+    box-shadow: 0 8px 25px rgba(3, 12, 20, 0.35);
+    border: 5px solid rgba(3, 17, 20, 0.15);
+    transition: all 0.3s ease;
+  }
+  
+  .flow-icon:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 30px rgba(3, 22, 29, 0.45);
+  }
+  
+  .flow-label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #003366;
+  }
+  
+  .arrow {
+    font-size: 36px;
+    color: #003366;
+    flex-shrink: 0;
+    opacity: 0.9;
+  }
+  
+ 
+  
+  /* Animaciones suaves */
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }
+  
+  /* Responsividad */
+  @media (max-width: 768px) {
+    .flow-diagram {
+      flex-direction: column;
+      gap: 25px;
+    }
+  
+    .arrow {
+      transform: rotate(90deg);
+    }
+  
+    .flow-icon {
+      width: 90px;
+      height: 90px;
+      font-size: 40px;
+    }
+  
+    .api-showcase {
+      font-size: 14px;
+      padding: 20px;
+    }
+  }
+  
+  /* ============================================================ */
+/* CASOS DE USO REAL */
+/* ============================================================ */
+
+.usecase-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 50px;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .usecase-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 35px 30px;
+    box-shadow: 0 4px 20px rgba(0, 51, 102, 0.1);
+    border-left: 5px solid #00BFFF;
+    transition: all 0.3s ease;
+  }
+  
+  .usecase-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(0, 191, 255, 0.25);
+  }
+  
+  .usecase-card h4 {
+    font-family: 'Montserrat', sans-serif;
+    color: #003366;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  
+  .usecase-card p {
+    font-family: 'Open Sans', sans-serif;
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .usecase-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .usecase-card {
+      padding: 25px 20px;
+    }
+  
+    .usecase-card h4 {
+      font-size: 18px;
+    }
+  
+    .usecase-card p {
+      font-size: 15px;
+    }
+  }
+  /* ============================================================ */
+/* TARJETAS CLICABLES EN CONJUNTO DE DATOS */
+/* ============================================================ */
+.stat-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 51, 102, 0.1);
+    text-align: center;
+    transition: all 0.3s ease;
+    color: inherit;
+    text-decoration: none;
+    display: block; /* Esto permite que el <a> tenga todo el área */
+  }
+  
+  .stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 191, 255, 0.25);
+    background: #f8fcff;
+  }
+  
+  /* Asegurar que texto e íconos sigan con su color */
+  .stat-card .stat-number,
+  .stat-card .stat-label {
+    pointer-events: none; /* evita que el texto bloquee el click */
+  }
+/* ============================================================ */
+/* TARJETAS DE CATEGORÍA CLICABLES */
+/* ============================================================ */
+.category-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    color: #003366;
+    padding: 25px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(0, 51, 102, 0.1);
+    border-left: 5px solid #00BFFF;
+    transition: all 0.3s ease;
+  }
+  
+  .category-item:hover {
+    transform: translateX(8px) scale(1.02);
+    box-shadow: 0 8px 30px rgba(0, 191, 255, 0.25);
+    background: #f8fcff;
+    text-decoration: none;
+  }
+  
+  /* Para evitar que los elementos internos bloqueen el clic */
+  .category-item * {
+    pointer-events: none;
+  }
+
+/* ============================================================ */
+/* CAJA DE CASO PRÁCTICO */
+/* ============================================================ */
+.api-showcase {
+    background: #003366;
+    color: #00BFFF;
+    padding: 35px 40px;
+    border-radius: 15px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    margin-top: 40px;
+    box-shadow: 0 4px 20px rgba(0, 51, 102, 0.3);
+    position: relative;
+    line-height: 1.6;
+  }
+  
+  .api-title {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    background: #00BFFF;
+    color: #003366;
+    padding: 5px 15px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .api-showcase ul {
+    margin-top: 25px;
+    padding-left: 20px;
+    list-style: none;
+  }
+  
+  .api-showcase li {
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .api-showcase li::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: #00BFFF;
+    border-radius: 50%;
+    display: inline-block;
+  }
+  /* ============================================================ */
+/* IMPACTO EN LA GESTIÓN PÚBLICA */
+/* ============================================================ */
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+    justify-items: center;
+  }
+  
+  .impact-card {
+    background: #ffffff;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 51, 102, 0.1);
+    transition: all 0.3s ease;
+    max-width: 550px;
+  }
+  
+  .impact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(0, 191, 255, 0.25);
+  }
+  
+  .impact-icon-box {
+    background: #00BFFF;
+    color: white;
+    min-width: 60px;
+    min-height: 60px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    flex-shrink: 0;
+  }
+  
+  .impact-content h4 {
+    font-family: 'Montserrat', sans-serif;
+    color: #003366;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 8px;
+  }
+  
+  .impact-content p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .impact-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    .impact-card {
+      flex-direction: row;
+      align-items: center;
+      text-align: left;
+      padding: 20px;
+    }
+  
+    .impact-icon-box {
+      min-width: 50px;
+      min-height: 50px;
+      font-size: 26px;
+    }
+  
+    .impact-content h4 {
+      font-size: 18px;
+    }
+  
+    .impact-content p {
+      font-size: 15px;
+    }
+  }
+ /* ============================================================ */
+/* SLIDE DE CIERRE / GRACIAS */
+/* ============================================================ */
+
+.closure-content {
+    text-align: center;
+    color: #ffffff;
+  }
+  
+  .closure-content h1 {
+    font-size: 48px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+  
+  .closure-content p {
+    font-size: 20px;
+    font-weight: 400;
+    opacity: 0.95;
+    margin-bottom: 50px;
+  }
+  
+  .closure-grid {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+  }
+  
+  /* Tarjetas principales (enlaces clicables) */
+  .closure-card {
+    background: #ffffff;
+    color: #003366;
+    text-decoration: none;
+    border-radius: 18px;
+    padding: 25px 40px;
+    width: 320px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .closure-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 15px 40px rgba(0, 191, 255, 0.35);
+  }
+  
+  /* Ícono dentro de la tarjeta */
+  .closure-icon {
+    font-size: 44px;
+    background: linear-gradient(135deg, #00BFFF, #007ACC);
+    color: white;
+    border-radius: 12px;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  
+  /* Texto dentro de la tarjeta */
+  .closure-info h4 {
+    font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #003366;
+  }
+  
+  .closure-info span {
+    font-size: 16px;
+    color: #007ACC;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+  
+  /* Pie de página */
+  .closure-footer {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    opacity: 0.9;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .closure-content h1 {
+      font-size: 32px;
+    }
+  
+    .closure-content p {
+      font-size: 18px;
+    }
+  
+    .closure-card {
+      width: 100%;
+      padding: 20px;
+    }
+  
+    .closure-icon {
+      width: 60px;
+      height: 60px;
+      font-size: 36px;
+    }
+  }
+  
